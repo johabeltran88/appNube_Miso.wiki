@@ -1,5 +1,5 @@
-## Proyecto File Converter
-### Integrantes
+Proyecto File Converter
+Integrantes
 
 | Nombre           | Correo                       |
 |------------------|------------------------------|
@@ -8,7 +8,7 @@
 | Fernando Garzón   |of.garzon2662@uniandes.edu.co      | 
 | Alejandro Martinez|ma.martinezp123@uniandes.edu.co      | 
 
-### Acuerdos
+Acuerdos
 | Acuerdos| 
 |------------------|
 | Siempre comunicarse con respeto con los compañeros de trabajo.   |
@@ -18,7 +18,7 @@
 | Enfocarnos en la solución de un problema rápidamente en vez de señalar el culpable. |
 | Intentaremos tener las entregas por tarde el día sábado de cada semana. |
 
-### Metodología
+Metodología
 | Metodología | 
 |------------------|
 | El canal de comunicación será Slack. |
