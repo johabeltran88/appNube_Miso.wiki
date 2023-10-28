@@ -7,3 +7,4 @@
 * [Resultados de pruebas](Resultados-Pruebas)
 * [Arquitectura del Despliegue en GCP](Arquitectura-Despliegue-GCP)
 * [Ajuste Análisis de capacidad](Ajuste-Analisis-Capacidad)
+* [Video Sustentación 2](Video-sustentacion2)
