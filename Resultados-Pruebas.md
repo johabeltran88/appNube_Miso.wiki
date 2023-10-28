@@ -1,0 +1,1 @@
+[Resultado de pruebas de estrés.pdf](https://github.com/johabeltran88/appNube_Miso/files/13194194/Resultado.de.pruebas.de.estres.pdf)
