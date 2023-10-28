@@ -23,4 +23,10 @@ Convención: UML
 
 # Diagrama de Despliegue de nuestra Aplicación
 
+Vista: Despliegue
+
+Modelo: Despliegue
+
+Convención: UML
+
 ![Diagrama_despliegue drawio](https://github.com/johabeltran88/appNube_Miso/assets/5341117/c97dabfe-1aab-41ff-9804-5041696a00ed)
