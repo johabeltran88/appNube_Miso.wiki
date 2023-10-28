@@ -12,6 +12,12 @@
 
 # Diagrama de Componentes de nuestra Aplicación
 
+Vista: Comonentes
+
+Modelo: Componentes
+
+Convención: UML
+
 ![Diagrama_componentes drawio](https://github.com/johabeltran88/appNube_Miso/assets/5341117/b8117fd3-b18d-4751-bbae-68d6c8dcf2d7)
 
 
