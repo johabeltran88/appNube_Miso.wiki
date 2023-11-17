@@ -14,3 +14,4 @@
 * [Video Sustentación 3](Video-sustentacion3)
 
 #### Escalamiento Web + Escalamiento Batch
+* [Arquitectura Escalamiento Batch + Escalamiento Web](Arquitectura-Despliegue-Entrega-4)
