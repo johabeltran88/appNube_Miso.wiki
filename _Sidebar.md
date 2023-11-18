@@ -15,3 +15,4 @@
 
 #### Escalamiento Worker-Server y PubSub
 * [Arquitectura Escalamiento Worker-Server y PubSub](Arquitectura-Despliegue-Entrega-4)
+* [Video Sustentación 4](Video-sustentacion4)
