@@ -13,5 +13,5 @@
 * [Arquitectura, conclusiones y consideraciones](Arquitectura-conclusiones-y-consideraciones)
 * [Video Sustentación 3](Video-sustentacion3)
 
-#### Escalamiento Web + Escalamiento Batch
+#### Escalamiento Worker-Server y PubSub
 * [Arquitectura Escalamiento Batch + Escalamiento Web](Arquitectura-Despliegue-Entrega-4)
