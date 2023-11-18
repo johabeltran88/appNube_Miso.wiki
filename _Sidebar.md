@@ -14,4 +14,4 @@
 * [Video Sustentación 3](Video-sustentacion3)
 
 #### Escalamiento Worker-Server y PubSub
-* [Arquitectura Escalamiento Batch + Escalamiento Web](Arquitectura-Despliegue-Entrega-4)
+* [Arquitectura Escalamiento Worker-Server y PubSub](Arquitectura-Despliegue-Entrega-4)
