@@ -16,3 +16,7 @@
 #### Escalamiento Worker-Server y PubSub
 * [Arquitectura Escalamiento Worker-Server y PubSub](Arquitectura-Despliegue-Entrega-4)
 * [Video Sustentación 4](Video-sustentacion4)
+
+#### Escalamiento cloud run
+* [Arquitectura Escalamiento cloud run](Arquitectura-Despliegue-Entrega-5)
+* [Video Sustentación 5](Video-sustentacion5)
